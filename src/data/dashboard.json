@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cspm", "name": "CSPM Executive Dashboard", "tab": "CSPM",
+    "widgets": [
+      {"id":"accounts","name":"Cloud Accounts","text":"Cloud account connectivity overview","type":"donut","enabled":true,"segments":[{"label":"Connected","value":2,"color":"#5075f5"},{"label":"Not connected","value":2,"color":"#e1e7ff"}]},
+      {"id":"risk","name":"Cloud Account Risk Assessment","text":"Cloud configuration posture across all accounts","type":"donut","enabled":true,"segments":[{"label":"Failed","value":1689,"color":"#c31b24"},{"label":"Warning","value":681,"color":"#f7cd35"},{"label":"Not available","value":36,"color":"#c4cad7"},{"label":"Passed","value":7253,"color":"#169b56"}]},
+      {"id":"compliance","name":"Compliance Overview","text":"Review policy violations and compliance findings across cloud resources.","type":"text","enabled":false}
+    ]
+  },
+  {
+    "id":"cwpp","name":"CWPP Dashboard","tab":"CWPP",
+    "widgets":[
+      {"id":"namespace","name":"Top 5 Namespace Specific Alerts","text":"No graph data available!","type":"empty","enabled":true},
+      {"id":"workload","name":"Workload Alerts","text":"No graph data available!","type":"empty","enabled":true},
+      {"id":"runtime","name":"Runtime Protection","text":"Monitor container runtime activity and investigate unusual events.","type":"text","enabled":false}
+    ]
+  },
+  {
+    "id":"registry","name":"Registry Scan","tab":"Image",
+    "widgets":[
+      {"id":"image-risk","name":"Image Risk Assessment","text":"Total vulnerabilities","type":"bar","enabled":true,"segments":[{"label":"Critical","value":9,"color":"#8c1615"},{"label":"High","value":150,"color":"#d32d24"},{"label":"Medium","value":779,"color":"#ed932f"},{"label":"Low","value":492,"color":"#f2c441"},{"label":"Unknown","value":40,"color":"#acb1bb"}]},
+      {"id":"image-issues","name":"Image Security Issues","text":"Total image findings","type":"bar","enabled":true,"segments":[{"label":"Critical","value":2,"color":"#8c1615"},{"label":"High","value":2,"color":"#d32d24"},{"label":"Medium","value":2,"color":"#ed932f"},{"label":"Low","value":1,"color":"#f2c441"},{"label":"Unknown","value":1,"color":"#acb1bb"}]}
+    ]
+  },
+  {
+    "id":"tickets","name":"Ticket Dashboard","tab":"Ticket",
+    "widgets":[
+      {"id":"open-tickets","name":"Open Security Tickets","text":"No open security tickets in this sample workspace.","type":"text","enabled":true},
+      {"id":"resolved-tickets","name":"Resolved Tickets","text":"Resolved findings will appear here.","type":"text","enabled":false}
+    ]
+  }
+]
